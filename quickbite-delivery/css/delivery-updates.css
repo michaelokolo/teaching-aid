@@ -1,0 +1,23 @@
+.delivery-updates {
+  padding: 60px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.delivery-updates h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.delivery-updates p {
+  max-width: 700px;
+  margin: 10px auto;
+  line-height: 1.6;
+  color: #333;
+}
+
+.fake-link {
+  color: #005fcc;
+  text-decoration: underline;
+  cursor: pointer;
+}

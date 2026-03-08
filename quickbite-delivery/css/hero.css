@@ -1,0 +1,23 @@
+.hero {
+  background-color: #f4c2c2; /* background-color: #ffffff*/
+  padding: 60px;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #f6dcdc; /*color:#222*/
+  font-size: 2rem;
+}
+
+.hero p {
+  color: #f6dcdc; /*color:#444*/
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #f6dcdc; /*background-color: #222*/
+  color: #f4c2c2; /*color: #ffffff*/
+  text-decoration: none;
+}

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickBite Delivery</title>
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/hero.css" />
+    <link rel="stylesheet" href="./css/featured-meals.css" />
+    <link rel="stylesheet" href="./css/delivery-updates.css" />
+    <link rel="stylesheet" href="./css/quick-order.css" />
+    <link rel="stylesheet" href="./css/locations.css" />
+    <link rel="stylesheet" href="./css/opening-hours.css" />
+    <link rel="stylesheet" href="./css/skip-link.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">QuickBite Delivery</h1>
+
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-menu"
+        >
+          ☰
+        </button>
+
+        <nav>
+          <ul id="main-menu" class="nav-list">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#hours">Opening Hours</a></li>
+            <li><a href="#order">Order</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <h2>Delicious food delivered fast</h2>
+
+        <p>Order your favourite meals in minutes.</p>
+
+        <a href="#order" class="cta">Order Now</a>
+
+        <!--
+        ISSUE: Low color contrast
+
+        The text color and background color are too similar,
+        making the content difficult to read.
+
+        Steps to fix:
+        1. Increase the contrast between text and background.
+        2. Use darker text on a light background or light text on a dark background.
+        3. Check contrast using a tool such as WebAIM Contrast Checker.
+        4. Aim for a minimum contrast ratio of 4.5:1.
+        -->
+      </section>
+
+      <!-- FEATURED MEALS -->
+      <section class="featured-meals">
+        <h2>Popular Meals</h2>
+
+        <!--
+        ISSUE: Missing alternative text
+
+        This image contains important content but has no alt attribute.
+
+        Steps to fix:
+        1. Add an alt attribute to the image.
+        2. Describe the image briefly and meaningfully.
+        3. Avoid phrases like "image of".
+        4. Example:
+        image1: alt="Double cheeseburger with lettuce, tomato, pickles and sauce on a toasted bun"
+        image2: alt="Pizza topped with chicken, pineapple, onion and melted cheese on a wooden board"
+        image3: alt="Fried chicken burger with melted cheese, onion and sauce on a toasted bun"
+
+        -->
+
+        <div class="meals-grid">
+          <article class="meal">
+            <img src="./images/burger.jpg" />
+
+            <h3>Classic Cheeseburger</h3>
+
+            <p>Juicy beef patty with lettuce, tomato, pickles and house sauce.</p>
+          </article>
+
+          <article class="meal">
+            <img src="./images/chicken-pinapple-pizza.jpg" />
+
+            <h3>Pepperoni Pizza</h3>
+
+            <p>Stone baked pizza topped with pepperoni and mozzarella cheese.</p>
+          </article>
+
+          <article class="meal">
+            <img src="./images/chicken-burger.jpg" />
+
+            <h3>Grilled Chicken Burger</h3>
+
+            <p>Grilled chicken breast with fresh lettuce and tomato.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- DELIVERY UPDATES -->
+      <section class="delivery-updates">
+        <h2>Delivery Updates</h2>
+
+        <p>
+          QuickBite Delivery has expanded to more neighbourhoods across the city. We are also
+          introducing new evening delivery slots to make ordering easier for customers who prefer
+          late-night meals.
+        </p>
+
+        <p>
+          We have also updated our delivery areas and opening hours.
+          <span class="fake-link">Click here</span> to learn more about the changes.
+        </p>
+
+        <!--
+        ISSUE: Link is not accessible
+
+        This element looks like a link but is built using a <span>.
+        It is not keyboard accessible and screen readers will not
+        recognise it as a link.
+
+        The link text "Click here" is also not descriptive.
+
+        Steps to fix:
+
+        1. Replace the <span> with a proper <a> element.
+        2. Provide a valid href attribute.
+        3. Make the link text descriptive so users understand
+            where the link will take them.
+
+        Example fix:
+
+        <a href="#">View delivery areas and opening hours</a>
+        -->
+      </section>
+
+      <!-- QUICK ORDER -->
+      <section class="quick-order">
+        <h2>Quick Order</h2>
+
+        <p>Place a quick order and we will deliver your favourite meals straight to your door.</p>
+
+        <form>
+          <input type="text" placeholder="Your name" />
+
+          <input type="email" placeholder="Email address" />
+
+          <input type="text" placeholder="Delivery address" />
+
+          <div class="radio-group">
+            <p>Choose how you would like to receive your order</p>
+
+            <label>
+              <input type="radio" name="delivery-method" />
+              Home Delivery
+            </label>
+
+            <label>
+              <input type="radio" name="delivery-method" />
+              Pick Up
+            </label>
+          </div>
+
+          <button type="submit">Place Order</button>
+        </form>
+
+        <!--
+        ISSUE 1: Form inputs do not have labels
+
+        Placeholders are not a replacement for labels.
+        Screen readers may not announce them correctly and
+        placeholders disappear when users start typing.
+
+        Steps to fix:
+
+        1. Add a <label> element for each input.
+        2. Give each input a unique id.
+        3. Connect the label to the input using the "for" attribute.
+
+        Example fix:
+
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="Email address">
+
+        <label for="address">Delivery address</label>
+        <input id="address" type="text" placeholder="Delivery address">
+
+
+        -->
+
+        <!--
+        ISSUE 2: Radio buttons are not grouped correctly
+
+        Radio inputs should be grouped using a <fieldset>
+        and described using a <legend>.
+
+        Without this structure, screen readers may not
+        understand the relationship between the options.
+
+        Steps to fix:
+
+        1. Replace the <div> with a <fieldset>.
+        2. Replace the question text with a <legend>.
+        3. Keep the radio buttons inside the fieldset.
+
+        Example fix:
+
+        <fieldset>
+
+            <legend>Choose how you would like to receive your order</legend>
+
+            <label>
+            <input type="radio" name="delivery-method">
+            Home Delivery
+            </label>
+
+            <label>
+            <input type="radio" name="delivery-method">
+            Pick Up
+            </label>
+
+        </fieldset>
+
+        -->
+      </section>
+
+      <!-- LOCATIONS -->
+      <section class="locations">
+        <h2>Our Locations</h2>
+
+        <p>
+          QuickBite operates in several locations across the city. Find the restaurant closest to
+          you.
+        </p>
+
+        <h4>City Centre</h4>
+
+        <p>12 Market Street, open from 9am to 11pm.</p>
+
+        <h4>Riverside</h4>
+
+        <p>45 River Road, open from 10am to 10pm.</p>
+
+        <!--
+        ISSUE: Heading levels are skipped
+
+        Headings should follow a logical order.
+        Skipping heading levels can make navigation
+        difficult for screen reader users.
+
+        In this example the section jumps from <h2> to <h4>.
+
+        Steps to fix:
+
+        1. Do not skip heading levels.
+        2. Use <h3> for subsections under the <h2>.
+        3. Maintain a logical heading hierarchy.
+
+        Fixed example:
+
+        <h3>City Centre</h3>
+        <p>12 Market Street, open from 9am to 11pm.</p>
+
+        <h3>Riverside</h3>
+        <p>45 River Road, open from 10am to 10pm.</p>
+
+        -->
+      </section>
+
+      <!-- OPENING HOURS -->
+      <section class="opening-hours">
+        <h2>Opening Hours</h2>
+
+        <div class="table-title">Restaurant Opening Times</div>
+
+        <table>
+          <tr>
+            <td>Day</td>
+            <td>Opening Time</td>
+            <td>Closing Time</td>
+          </tr>
+
+          <tr>
+            <td>Monday</td>
+            <td>9:00 AM</td>
+            <td>10:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Tuesday</td>
+            <td>9:00 AM</td>
+            <td>10:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Wednesday</td>
+            <td>9:00 AM</td>
+            <td>10:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Thursday</td>
+            <td>9:00 AM</td>
+            <td>11:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Friday</td>
+            <td>9:00 AM</td>
+            <td>11:30 PM</td>
+          </tr>
+        </table>
+
+        <!--
+        ISSUE: Table is not accessible
+
+        Problems:
+        1. The table title is built with a <div> instead of a <caption>.
+        2. Table headers use <td> instead of <th>.
+
+        Screen readers rely on <caption> and <th>
+        to understand table structure.
+
+        Steps to fix:
+
+        1. Replace the <div> title with a <caption>.
+        2. Replace header cells with <th>.
+        3. Add scope="col" to header cells.
+
+        Fixed example:
+
+        <table>
+
+            <caption>Restaurant Opening Times</caption>
+
+            <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Opening Time</th>
+            <th scope="col">Closing Time</th>
+            </tr>
+
+            <tr>
+            <td>Monday</td>
+            <td>9:00 AM</td>
+            <td>10:00 PM</td>
+            </tr>
+
+        </table>
+
+        -->
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <p>&copy; 2026 QuickBite Delivery</p>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="./script/index.js"></script>
+  </body>
+</html>

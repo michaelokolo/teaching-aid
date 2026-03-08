@@ -1,0 +1,21 @@
+.locations {
+  padding: 60px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.locations h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.locations p {
+  max-width: 600px;
+  margin: 10px auto;
+  color: #555;
+}
+
+.locations h4,
+.locations h3 {
+  margin-top: 30px;
+}
