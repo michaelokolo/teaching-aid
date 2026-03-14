@@ -1,0 +1,46 @@
+.promo-offer {
+  padding: 60px 20px;
+  background: #fff7ed;
+}
+
+.promo-content {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.promo-image {
+  width: 220px;
+  border-radius: 10px;
+}
+
+.promo-text {
+  max-width: 500px;
+}
+
+.promo-button {
+  margin-top: 15px;
+  padding: 12px 18px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.promo-button:hover,
+.promo-button:focus {
+  background: #000;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .promo-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}

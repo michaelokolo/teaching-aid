@@ -6,6 +6,7 @@
     <title>QuickBite Delivery</title>
     <link rel="stylesheet" href="./css/header.css" />
     <link rel="stylesheet" href="./css/hero.css" />
+    <link rel="stylesheet" href="./css/promo.css" />
     <link rel="stylesheet" href="./css/featured-meals.css" />
     <link rel="stylesheet" href="./css/delivery-updates.css" />
     <link rel="stylesheet" href="./css/quick-order.css" />
@@ -60,6 +61,50 @@
         2. Use darker text on a light background or light text on a dark background.
         3. Check contrast using a tool such as WebAIM Contrast Checker.
         4. Aim for a minimum contrast ratio of 4.5:1.
+        -->
+      </section>
+
+      <!-- SPECIAL OFFER -->
+      <section class="promo-offer">
+        <div class="promo-content">
+          <!-- Decorative image -->
+          <img src="./images/fries.jpg" class="promo-image" />
+
+          <div class="promo-text">
+            <h2>Special Offer</h2>
+
+            <p>
+              Get 20% off your first QuickBite order today. Use the button below to apply the
+              discount to your order.
+            </p>
+
+            <div class="promo-button">Claim 20% Discount</div>
+          </div>
+        </div>
+
+        <!--
+        ISSUE: Using non-semantic elements for buttons
+
+        Developers sometimes create buttons using <div> or <span> elements.
+
+        Example of incorrect markup:
+
+        <div class="promo-button">Claim 20% Discount</div>
+
+        Problems:
+        1. Not keyboard accessible
+        2. Screen readers may not recognise it as a button
+        3. Requires extra JavaScript to behave correctly
+
+        Steps to fix:
+
+        1. Use the semantic <button> element.
+        2. Buttons automatically support keyboard interaction.
+        3. Screen readers recognise them correctly.
+
+        Example fix:
+
+        <button>Claim 20% Discount</button>
         -->
       </section>
 
