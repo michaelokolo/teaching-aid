@@ -29,6 +29,8 @@
   border: none;
   border-radius: 6px;
   cursor: pointer;
+  width: fit-content;
+  display: inline-block;
 }
 
 .promo-button:hover,
